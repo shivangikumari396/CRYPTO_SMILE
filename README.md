@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Based Smiles: Immutable USDC Rewards for Genuine Smiles 😊
 
 An innovative Web3 application that uses Openputer AI Oracle (inspired by AgentKit and built on Coinbase Development Platform) to analyze your smile and rewards genuine happiness with USDC cryptocurrency. 
@@ -68,3 +69,7 @@ MIT
 ---
 
 Built with ❤️ and 😊 on Base Network, powered by Openputer AI Oracle
+=======
+# CRYPTO_SMILE
+Crypto Smile A Web3 app that rewards users with USDC dollars for genuine smiles. It uses computer vision and machine learning to detect real smiles, and smart contracts on the blockchain to automatically send rewards.
+>>>>>>> a1eb7069a7745bed5211095abe6f3c9d3da98394
